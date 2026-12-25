@@ -15,12 +15,19 @@ A collection of Verilog RTL exercises, digital logic designs, and simulation exp
 
 | Project | Status |
 |---|---|
-| Logic Gates | Planned |
+| Logic Gates | Completed |
 | Half Adder and Full Adder | Planned |
-| Multiplexer and Decoder | Planned |
+| Multiplexer and Decoder | Completed (16:1 behavioral, 4:1 & 2:1 hierarchical) |
 | Flip-Flops and Counters | Planned |
-| Finite State Machines | Planned |
+| Finite State Machines | Completed (in mini-projects repo) |
 | Arithmetic Logic Unit (ALU) | Planned |
+
+## Completed Files
+
+- `01_logic_gates.v` / `tb_logic_gates.v`
+- `mux16to1.v` / `mux16to1_tb.v`
+- `m16to1using4to1.v` / `m16to1using4to1_tb.v`
+- `mux16to1u2to1.v` / `mux16to1u2to1_tb.v`
 
 ## Tools
 
